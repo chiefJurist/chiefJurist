@@ -1,4 +1,4 @@
-Welcome to this perplexing place. It's my personal coding diary, <br> while creating cool stuffs. <br> <br> <br> <br>
+Welcome to this perplexing place. <br> It's my personal coding diary while creating cool stuffs. <br> <br> <br> <br>
 <img src="media/top.png" alt="">
 
 
@@ -11,7 +11,7 @@ Welcome to this perplexing place. It's my personal coding diary, <br> while crea
 
 
 ## Currently
-- 🔭 A web, moibile, backend and embedded systems engineer.
+- 🔭 A web, mobile, backend and embedded systems engineer.
 - 💬 Ask me about software engineering, history and martial art.
 - ⚡ Fun fact: If it is achievable by another, it is attainable by me.
 - 📫 How to reach me: anthonynnannac@gmail.com <br> <br>
